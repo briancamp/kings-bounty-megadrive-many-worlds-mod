@@ -1,0 +1,17 @@
+# Power-on to the first overworld screen as the Knight on Normal (about frame 2000); used by tools/render_map.py and
+# tools/shot_compare.py (own copy so the tour bot's boot sequence can change independently).
+tag boot
+wait 1200
+tag newgame
+press Start
+wait 120
+press Start
+wait 120
+press Start
+wait 120
+press Start
+wait 180
+press Start
+wait 240
+waitram8 FFE472 1 600
+tag start

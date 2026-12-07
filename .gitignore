@@ -1,0 +1,9 @@
+# Patched ROMs, patches, regenerated maps and emulator output are build products: never commit them.
+/build/
+# Your own copy of the original ROM goes here (any file name). Ignore the folder, not "*.md":
+# Genesis ROMs and Markdown share the .md extension.
+/roms/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store

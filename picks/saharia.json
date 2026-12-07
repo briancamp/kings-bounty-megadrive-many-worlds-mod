@@ -1,0 +1,26 @@
+{
+ "continent": "saharia",
+ "selection": "checker and tour and completion, wall pieces at least 300 and sand at least 0.95x the wall tiles (measured, not on sight), the 20 picked greedily for the lowest pairwise terrain similarity",
+ "maps": [
+  {"seed": 2, "attempt": 9, "sha1": "a7c78dbe0b3279f7a0ce143d0b5446465725d1e5"},
+  {"seed": 3, "attempt": 1, "sha1": "5097ee5a722a0cabb09cab27e4ea7b7bd9501234"},
+  {"seed": 6, "attempt": 0, "sha1": "d70befa797131b97906da80ccb3f7f9a938fb234"},
+  {"seed": 12, "attempt": 3, "sha1": "4b9097928dfe312294b042e57167444bb5a57958"},
+  {"seed": 21, "attempt": 4, "sha1": "ab8aecf1b889014cc7c8883d7fca55d0ca03c034"},
+  {"seed": 23, "attempt": 0, "sha1": "75b02bb2f40eef397f8db310be7f2feda85f9bac"},
+  {"seed": 25, "attempt": 1, "sha1": "0024638ea94125cc183f0bda15d282e35e74f562"},
+  {"seed": 30, "attempt": 1, "sha1": "82715f4085bceeeed348cf4aa76a5a4923bfa2ea"},
+  {"seed": 32, "attempt": 1, "sha1": "f16b63b7cd397d0a40ce9e95183a8811926eae8d"},
+  {"seed": 51, "attempt": 4, "sha1": "29daab836bb4ac25fa0746c819fdb686e4ea4a0d"},
+  {"seed": 54, "attempt": 1, "sha1": "46bb9fb2287ccaa8a5c54526a34418901cd923e3"},
+  {"seed": 56, "attempt": 5, "sha1": "6d3b6882b9c7e4cd770a09ad11d5a39cd15fe9aa"},
+  {"seed": 60, "attempt": 1, "sha1": "8c989b095bd01265c33ab1a9e2d8305890b38868"},
+  {"seed": 64, "attempt": 4, "sha1": "a6daee70576d452c309cf0b565c90ccd1ec5599a"},
+  {"seed": 69, "attempt": 1, "sha1": "81583df66e42c5c3ff6bee50bc231f8f0f7dcead"},
+  {"seed": 81, "attempt": 4, "sha1": "6203a4a238dad8d21d247b95911fcedd3d7c1797"},
+  {"seed": 106, "attempt": 2, "sha1": "5b0540d80e524a89122fffd94f969cc285467c11"},
+  {"seed": 111, "attempt": 2, "sha1": "fe06d8a69071438ff5f47bd6894cbf171baaaf56"},
+  {"seed": 114, "attempt": 1, "sha1": "a30d450f16efec9f77a1c0d6ce7b97fe47d8e1a7"},
+  {"seed": 117, "attempt": 3, "sha1": "fb075127d1e6921ad1a14b4d4cc35f84d19c3082"}
+ ]
+}

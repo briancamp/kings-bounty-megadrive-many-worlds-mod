@@ -1,0 +1,33 @@
+Original UI flows, measured in MAME on the original ROM (+ base patch), P4b prep. Screenshots: build/p4b/shots/ (tools/p4b_flows.py).
+
+START MENU (title -> Start -> art screen -> Start -> "Select Character and Press Start"; the second Start clears the demo flag $FFE56E)
+  Entries in order, cursor $FFE7AC = 0..4 (Right moves forward and wraps 4 -> 0, Left backward): 0 Sir Crimsaun the Knight,
+  1 Lord Palmer the Paladin, 2 Tynnestra the Sorceress, 3 Mad Moham the Barbarian, 4 "Continue Game in Progress" (= password).
+  Start on 0-3 -> difficulty box (Easy/Normal/Hard/Impossible?, Normal preselected) -> Start -> art screen -> (Start after ~180 frames) -> overworld.
+  Start on 4 -> Intro 0x188E calls GetCode 0x1C54: the password screen. Helpers: p4b_boot, p4b_title N.
+
+PASSWORD ENTRY SCREEN (banner "Enter Password and Press Start")
+  Text area: 7 rows x 8 slots (56 characters), shown with dashes (3-2-3 per row). Text cursor = a blue block; $FF9A9B = its position (0-55).
+  Grid below: 8 columns x 5 rows, arrow = grid cursor (D-pad, wraps both ways; tile x $FF9A9F = 8 + 3 * col, tile y $FF9AA7 = 17 + row):
+      A B C D E F G H / I J K L M N O P / Q R S T U V W X / Y Z 1 2 3 4 5 6 / 7 8 9 0 ^ _ < >   (^ _ < > are arrow glyphs)
+  A, B or C types the cell under the arrow at the text cursor (all three buttons do the same; there is no cancel and no backspace).
+  The arrow cells move the text cursor: < -1, > +1, ^ -8, _ +8 (nothing is typed). After the 56th character the position wraps to 0.
+  Entry buffer: GetCode's stack local $FF9B64, 56 bytes = grid cell index (0-35 as above, 36 = empty).
+  Confirm: Start. Invalid: banner "Invalid Password!", the typed text stays, the next key press only clears the banner (nothing typed).
+  Valid: the class art screen, then the overworld (~100 frames); the world seed $FFFF3E comes from the code.
+  Helpers: p4b_pwtype TEXT (moves the grid cursor the short way, presses A, waits for the position byte), p4b_text.
+
+CODE DISPLAY ALPHABET: the code screen shows 32 symbols through a ROM table at 0x2AAE2 = "ABCDEFGH1JKLMN0PQR5T7VWXYZ823496"
+  (no I, O, S, U on screen: value 8 is '1', 14 is '0', 18 is '5', 20 is '7'). Type what is shown. Its RAM buffer is Showpassword's
+  stack local $FF9B78, 56 bytes of 5-bit values (XOR-scrambled with a random key byte, so the same state shows a different code each time).
+
+IN-GAME MENU (A on the overworld): 11 items: 0 View your army, 1 View your character, 2 Look at continent map, 3 Use magic, 4 Contract
+  information, 5 Wait to end of week, 6 Look at puzzle pieces, 7 Search the area, 8 Dismiss army, 9 Game controls, [blank row], 10 Get password.
+  The arrow starts on the last pick, remembered in $FFE51A = 9 + screen row (item 10 is row 11: reads 20; the harness `menu` op assumes 9 + index and
+  mis-reads that, p4b_menu does not). Down wraps 10 -> 0.
+  "Get password" -> Quit 0x7826 -> Showpassword 0x785A: a box "Password" with the 56-character code (7 rows, 3-2-3 dashes) over the map,
+  banner "Press Start to continue." Only Start leaves (A, B do nothing); $FFE472 is 0 on that screen and 1 after Start.
+  Helpers: p4b_menu N, p4b_getpw (menu 10 + wait for a full code in $FF9B78), p4b_text, p4b_leave.
+
+No VRAM/nametable access from Lua in MAME's genesis driver, so text is read from the routines' RAM buffers (no OCR); both buffers are stack
+locals, fixed for the original ROM (the world-code patch will move them: KB_P4B_CFG=file.lua adjusts the addresses).

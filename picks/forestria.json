@@ -1,0 +1,26 @@
+{
+ "continent": "forestria",
+ "selection": "checker and tour and completion, then a farthest-point pick on terrain features",
+ "maps": [
+  {"seed": 16, "attempt": 0, "sha1": "3aa58788a343cc528089e568c56a39f3e00169c6"},
+  {"seed": 1, "attempt": 3, "sha1": "2ad811c48bd717792264d07b25464b73a2fc766e"},
+  {"seed": 36, "attempt": 0, "sha1": "5d99a4ee5b88d1f2d6799717b33a162f3f550c65"},
+  {"seed": 44, "attempt": 0, "sha1": "663bd7c80dc5bef81b82dbe1df616ff2ef058f93"},
+  {"seed": 29, "attempt": 1, "sha1": "ac3cfa5a96a19a9b7e878bfdc2ead64d577dc0f5"},
+  {"seed": 40, "attempt": 0, "sha1": "c14618579f74a3c446d7cc2bdc2c4ee189256f2d"},
+  {"seed": 12, "attempt": 0, "sha1": "8945c6669363ad5ed033c3eb44ec525b3537f6c7"},
+  {"seed": 6, "attempt": 5, "sha1": "3d9c22806de997f053853c7ad9e659dcac1b48a5"},
+  {"seed": 26, "attempt": 2, "sha1": "78f77f52b92cc6b022780292e58f27c7aa653ddd"},
+  {"seed": 56, "attempt": 3, "sha1": "f6b01c3a62ea30ef951f6d95866136cb3760d353"},
+  {"seed": 8, "attempt": 0, "sha1": "43e3c1f33d2d2f8e9375610d92d9cfc3a81ce871"},
+  {"seed": 31, "attempt": 1, "sha1": "3aa07651c401aeea4e95847eb597605c208f2c15"},
+  {"seed": 15, "attempt": 0, "sha1": "57c02ebe3013566442e8a246934e4e5f187cc3e2"},
+  {"seed": 4, "attempt": 7, "sha1": "635730f57ff7a5532c14999fea0820b0a1d906ed"},
+  {"seed": 22, "attempt": 1, "sha1": "1b13a2cff403c1642473ed05e90f040d5fbc0327"},
+  {"seed": 34, "attempt": 0, "sha1": "fda4425eff3c8e75198b7b3cb7313f7eeb7c2176"},
+  {"seed": 43, "attempt": 4, "sha1": "02c33521a6f80e81bb7a256bb20432ae9c1d5b15"},
+  {"seed": 57, "attempt": 10, "sha1": "053bd490cbc41d1d62d8bafc75f6c890bd674f26"},
+  {"seed": 39, "attempt": 7, "sha1": "441c28b9e854dff92e8e39ebbff0ca837f00c4bf"},
+  {"seed": 5, "attempt": 0, "sha1": "2e2d61af72969a2927e58094bec99c3b429db061"}
+ ]
+}

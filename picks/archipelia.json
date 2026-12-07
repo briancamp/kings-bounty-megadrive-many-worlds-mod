@@ -1,0 +1,26 @@
+{
+ "continent": "archipelia",
+ "selection": "checker and tour and completion, looked at in order of wall-piece size down to the 20th that passed on sight (20 rejected on sight: open grass with wall crumbs and spots on it, castles in the open, or a fragmented main island), the 20 with the largest wall pieces",
+ "maps": [
+  {"seed": 8, "attempt": 6, "sha1": "e93a0316cb0197e1af103b90a62740b7c5d86bd2"},
+  {"seed": 9, "attempt": 1, "sha1": "44f6836929ce71263889dfcd060b93ab9571ee82"},
+  {"seed": 15, "attempt": 4, "sha1": "d50828db3ff3dd2aebca166e39e097143db8de44"},
+  {"seed": 19, "attempt": 5, "sha1": "2516c8cb1f79056731466c7c4913d5657a0e1b3a"},
+  {"seed": 27, "attempt": 0, "sha1": "4ae69004b46c9749af25f88914b3d9514ac05d9b"},
+  {"seed": 30, "attempt": 0, "sha1": "c9fb98459be442f04370f7fd0a64485050fd2f40"},
+  {"seed": 31, "attempt": 0, "sha1": "5668b7ba71c6555b837c94e0cfd20c03e67a506a"},
+  {"seed": 32, "attempt": 3, "sha1": "149951a713a40a7c3b8e1792efe433393b592cac"},
+  {"seed": 34, "attempt": 0, "sha1": "0f9596a3b77d4e86450340959247cd9b6ad6f2d8"},
+  {"seed": 38, "attempt": 11, "sha1": "37b6e337f36fdd9bd674532bc09ddc96c4e5c46d"},
+  {"seed": 43, "attempt": 0, "sha1": "18b7e4161534775375c63ae16d9163d3b2c845af"},
+  {"seed": 45, "attempt": 0, "sha1": "6bd8b67ed2e3fa9c5779ff024a7000bef25f1882"},
+  {"seed": 56, "attempt": 0, "sha1": "583b4afaa5bd5b7ee146a33cf9f0b5353f183953"},
+  {"seed": 57, "attempt": 0, "sha1": "8f7b87aafeeb2df68d3cc0e9bc80aeb0a4435c52"},
+  {"seed": 62, "attempt": 0, "sha1": "c19bb14738384df38840faaee83ab44aa47297d6"},
+  {"seed": 71, "attempt": 0, "sha1": "36414f19822f6fcfe1e5a08bb25e418f7e55afd2"},
+  {"seed": 75, "attempt": 4, "sha1": "07320c72951416cb89a0bc9b22038eaf91057917"},
+  {"seed": 84, "attempt": 18, "sha1": "3e3d56c8f23c949d0064c0306d2e285286a2dee3"},
+  {"seed": 99, "attempt": 0, "sha1": "d78dbe1bc159307082f2b7e1c94306abfef1555a"},
+  {"seed": 102, "attempt": 1, "sha1": "597a7790b8173666d9d033545078ce4829dba23c"}
+ ]
+}

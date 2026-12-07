@@ -1,0 +1,15 @@
+King's Bounty: Many Worlds Mod
+
+King's Bounty and King's Bounty: The Conqueror's Quest are trademarks of their
+respective owners. This mod is unofficial, fan-made, and not affiliated with,
+endorsed by, or sponsored by any owner of the game or its trademarks.
+
+No ROM image and no data copied from the ROM is included in this repository.
+To build or apply the mod you need your own, legally obtained copy of the
+original cartridge ROM, King's Bounty - The Conqueror's Quest (USA), SHA-1
+32f90806f44a0bd1d65d84ceeb644681b9cee967. The build reads that ROM and never
+modifies it; everything it derives from the ROM is written to build/, which is
+not part of the repository.
+
+The MIT license in LICENSE applies only to the code, documentation and assets
+made for this project.

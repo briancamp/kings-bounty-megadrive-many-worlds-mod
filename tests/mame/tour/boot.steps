@@ -1,0 +1,16 @@
+# Power-on to the first overworld screen as the Knight on Normal (about frame 2000). Include from other step files.
+tag boot
+wait 1200
+tag newgame
+press Start
+wait 120
+press Start
+wait 120
+press Start
+wait 120
+press Start
+wait 180
+press Start
+wait 240
+waitram8 FFE472 1 600
+tag start

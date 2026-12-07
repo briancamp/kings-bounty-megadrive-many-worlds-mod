@@ -1,0 +1,540 @@
+{
+ "version": 4,
+ "source": "measured in MAME and in the game code during the engine survey (docs/engine.md); the checker section is recomputed from the ROM by tests/py/test_mapcheck.py",
+ "map": {
+  "w": 64,
+  "h": 64,
+  "row0": "bottom",
+  "ram": "0xFF9C52",
+  "rom": "0x1AA8E"
+ },
+ "passability": [
+  {
+   "tiles": [
+    0,
+    0
+   ],
+   "name": "grass",
+   "foot": true,
+   "boat": "disembarks",
+   "fly": true,
+   "land": true,
+   "monster": true
+  },
+  {
+   "tiles": [
+    1,
+    1
+   ],
+   "name": "unused (0x01)",
+   "foot": true,
+   "boat": "disembarks",
+   "fly": true,
+   "land": false,
+   "monster": false
+  },
+  {
+   "tiles": [
+    2,
+    4
+   ],
+   "name": "castle body",
+   "foot": false,
+   "boat": "blocked",
+   "fly": true,
+   "land": false,
+   "monster": false
+  },
+  {
+   "tiles": [
+    5,
+    5
+   ],
+   "name": "castle gate",
+   "foot": true,
+   "boat": "disembarks",
+   "fly": true,
+   "land": false,
+   "monster": false
+  },
+  {
+   "tiles": [
+    6,
+    7
+   ],
+   "name": "castle body",
+   "foot": false,
+   "boat": "blocked",
+   "fly": true,
+   "land": false,
+   "monster": false
+  },
+  {
+   "tiles": [
+    8,
+    9
+   ],
+   "name": "bridge",
+   "foot": true,
+   "boat": "sails",
+   "fly": true,
+   "land": false,
+   "monster": false
+  },
+  {
+   "tiles": [
+    10,
+    10
+   ],
+   "name": "town",
+   "foot": true,
+   "boat": "disembarks",
+   "fly": true,
+   "land": false,
+   "monster": false
+  },
+  {
+   "tiles": [
+    11,
+    11
+   ],
+   "name": "chest",
+   "foot": true,
+   "boat": "disembarks",
+   "fly": true,
+   "land": false,
+   "monster": false
+  },
+  {
+   "tiles": [
+    12,
+    15
+   ],
+   "name": "dwelling / cave",
+   "foot": true,
+   "boat": "disembarks",
+   "fly": true,
+   "land": false,
+   "monster": false
+  },
+  {
+   "tiles": [
+    16,
+    16
+   ],
+   "name": "sign",
+   "foot": true,
+   "boat": "disembarks",
+   "fly": true,
+   "land": false,
+   "monster": false
+  },
+  {
+   "tiles": [
+    17,
+    17
+   ],
+   "name": "army spot / barrier",
+   "foot": true,
+   "boat": "disembarks",
+   "fly": true,
+   "land": false,
+   "monster": false
+  },
+  {
+   "tiles": [
+    18,
+    19
+   ],
+   "name": "artifact",
+   "foot": true,
+   "boat": "disembarks",
+   "fly": true,
+   "land": false,
+   "monster": false
+  },
+  {
+   "tiles": [
+    20,
+    32
+   ],
+   "name": "water",
+   "foot": false,
+   "boat": "sails",
+   "fly": true,
+   "land": false,
+   "monster": false
+  },
+  {
+   "tiles": [
+    33,
+    45
+   ],
+   "name": "woods",
+   "foot": false,
+   "boat": "blocked",
+   "fly": true,
+   "land": false,
+   "monster": false
+  },
+  {
+   "tiles": [
+    46,
+    58
+   ],
+   "name": "desert",
+   "foot": true,
+   "boat": "disembarks",
+   "fly": true,
+   "land": false,
+   "monster": false
+  },
+  {
+   "tiles": [
+    59,
+    71
+   ],
+   "name": "mountains",
+   "foot": false,
+   "boat": "blocked",
+   "fly": true,
+   "land": false,
+   "monster": false
+  },
+  {
+   "tiles": [
+    72,
+    72
+   ],
+   "name": "off-map value",
+   "foot": true,
+   "boat": "sails",
+   "fly": true,
+   "land": false,
+   "monster": false
+  },
+  {
+   "tiles": [
+    73,
+    78
+   ],
+   "name": "artifact",
+   "foot": true,
+   "boat": "disembarks",
+   "fly": true,
+   "land": false,
+   "monster": false
+  },
+  {
+   "tiles": [
+    79,
+    127
+   ],
+   "name": "unused",
+   "foot": true,
+   "boat": "disembarks",
+   "fly": true,
+   "land": false,
+   "monster": false
+  }
+ ],
+ "events": [
+  {
+   "tiles": "0x00",
+   "handler": "-",
+   "addr": "-",
+   "result": "nothing; hero walks through"
+  },
+  {
+   "tiles": "0x05",
+   "handler": "CastleDoor",
+   "addr": "0xC318",
+   "result": "ran CastleDoor"
+  },
+  {
+   "tiles": "0x08",
+   "handler": "-",
+   "addr": "-",
+   "result": "nothing; hero walks through"
+  },
+  {
+   "tiles": "0x09",
+   "handler": "-",
+   "addr": "-",
+   "result": "nothing; hero walks through"
+  },
+  {
+   "tiles": "0x0A",
+   "handler": "Town",
+   "addr": "0xAE1E",
+   "result": "probe blocked by an earlier dialog; Town ran in tour-town.tsv (tag town)"
+  },
+  {
+   "tiles": "0x0B",
+   "handler": "Chest",
+   "addr": "0xA678",
+   "result": "ran Chest, Addperiod"
+  },
+  {
+   "tiles": "0x0C",
+   "handler": "Gen",
+   "addr": "0xB9C2",
+   "result": "ran Gen, Eventpic, PrintK, Addperiod, AddK, Inputnum"
+  },
+  {
+   "tiles": "0x0D",
+   "handler": "Gen",
+   "addr": "0xB9C2",
+   "result": "ran Gen, Eventpic, PrintK, Addperiod, AddK, Inputnum"
+  },
+  {
+   "tiles": "0x0E",
+   "handler": "Gen",
+   "addr": "0xB9C2",
+   "result": "ran Gen, Eventpic, PrintK, Addperiod, AddK, Inputnum"
+  },
+  {
+   "tiles": "0x0F",
+   "handler": "Gen",
+   "addr": "0xB9C2",
+   "result": "ran Gen, Eventpic, PrintK, Addperiod, AddK, Inputnum"
+  },
+  {
+   "tiles": "0x10",
+   "handler": "Sign",
+   "addr": "0xA520",
+   "result": "ran Sign"
+  },
+  {
+   "tiles": "0x11",
+   "handler": "-",
+   "addr": "-",
+   "result": "nothing; hero walks through"
+  },
+  {
+   "tiles": "0x12",
+   "handler": "Artifact",
+   "addr": "0xD8FE",
+   "result": "ran Artifact, Puzzlemini"
+  },
+  {
+   "tiles": "0x13",
+   "handler": "Artifact",
+   "addr": "0xD8FE",
+   "result": "ran Artifact, Puzzlemini"
+  },
+  {
+   "tiles": "0x2E",
+   "handler": "-",
+   "addr": "-",
+   "result": "nothing; hero walks through"
+  },
+  {
+   "tiles": "0x49",
+   "handler": "Artifact",
+   "addr": "0xD8FE",
+   "result": "ran Artifact, Puzzlemini"
+  },
+  {
+   "tiles": "0x4A",
+   "handler": "Artifact",
+   "addr": "0xD8FE",
+   "result": "ran Artifact, Puzzlemini"
+  },
+  {
+   "tiles": "0x4B",
+   "handler": "Artifact",
+   "addr": "0xD8FE",
+   "result": "ran Artifact, Puzzlemini"
+  },
+  {
+   "tiles": "0x4C",
+   "handler": "Artifact",
+   "addr": "0xD8FE",
+   "result": "ran Artifact, Puzzlemini"
+  },
+  {
+   "tiles": "0x4D",
+   "handler": "Artifact",
+   "addr": "0xD8FE",
+   "result": "ran Artifact, Puzzlemini"
+  },
+  {
+   "tiles": "0x4E",
+   "handler": "Artifact",
+   "addr": "0xD8FE",
+   "result": "ran Artifact, Puzzlemini"
+  }
+ ],
+ "fixed": {
+  "start": "Continentia (11,5), on foot, no boat (SetupGame 0x2814-0x2830); defeat/disgrace also return here (0x9DF0, 0xEEB8, 0xF526)",
+  "king_castle": "castle table entry 26 = (11,7) (CASTLE_X/CASTLE_Y)",
+  "archmage_alcove": "Continentia (11,19) (Gen 0xBC4A-0xBC70), tile 0x0E",
+  "barrier_tiles": "Continentia (7,8), (17,7), (17,6) set to 0x11 by Play 0x3F36-0x3F42 at absolute RAM bytes each time play starts",
+  "valley_safety": "monsters enter only tile 0x00; the King's valley must be closed by non-0x00 tiles except the three barrier tiles",
+  "monster_wake_radius": "a wandering monster moves only within 4 tiles of the hero (Wanderi 0x1547C)",
+  "monster_slots": "40 per continent: 35 from 0x91 spots, 5 friendly armies on reward spots",
+  "arrival": "by boat; x = 0x2A9AB[k], y = 0x2A9AF[k], direction = 0x2A9B3[k]: (11,1) N, (1,37) E, (14,63) S, (9,1) N",
+  "events_on_foot_only": "boats and flyers trigger no tile events (Events 0xA104)",
+  "event_mid_tile": "tile events fire mid-tile; castle gate fires on entry and blocks moving north unless flying",
+  "fly_landing": "only on 0x00, inside 0..63 (Flyland 0x6828)",
+  "sign_text": "index = continent*22 + order of 0x10 tiles scanning rows from y=0, x inner (Sign 0xA5AA); 2 lines x 29 bytes",
+  "world_seed": "u16 $FFFF3E = Random(0x400) + (choice1 << 10) + (choice2 << 12) (CreateCode 0x1AF2); seeds Prandom at 0x2794"
+ },
+ "checker": {
+  "alphabet_raw": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   6,
+   7,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   128,
+   133,
+   138,
+   139,
+   140,
+   142,
+   144,
+   145
+  ],
+  "counts": {
+   "0x85": [
+    12,
+    6,
+    6,
+    3
+   ],
+   "0x8A": [
+    11,
+    6,
+    6,
+    3
+   ],
+   "0x8B": [
+    75,
+    66,
+    45,
+    55
+   ],
+   "0x8C": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "0x8E": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "0x91": [
+    35,
+    27,
+    10,
+    15
+   ]
+  },
+  "valley_box": [
+   6,
+   17,
+   3,
+   9
+  ],
+  "valley_tiles": 26,
+  "vaults": [
+   {
+    "continent": 3,
+    "tiles": [
+     [
+      11,
+      52
+     ],
+     [
+      12,
+      52
+     ]
+    ]
+   }
+  ],
+  "monster_region_max": [
+   9,
+   15,
+   3,
+   8
+  ],
+  "spot_density_max": [
+   1.1,
+   1.0,
+   1.0,
+   1.3
+  ],
+  "open_field_max": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "pocket_reach_max": [
+   36,
+   35,
+   28,
+   78
+  ]
+ },
+ "hash": "cd3f88e27fe42894f628f6c265c835ac96c329305e9e376dd2b4e41d734c9a2a"
+}

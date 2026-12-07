@@ -1,0 +1,24 @@
+# P0.6: new game (Knight, Normal) on a selector ROM, then dump work RAM and a screenshot. Used by MAME and ClownMDEmu
+# (frame waits only, no waitram). tests/mame/slot1-poke.steps adds the RAM poke for the plain `selector` ROM.
+wait 1200
+press Start
+wait 120
+press Start
+wait 120
+press Start
+wait 120
+press Start
+wait 180
+press Start
+wait 400
+dumpram slot1.bin
+snap slot1
+# walk one tile south and a few west, so the water that replaced the woods at (7,5)-(8,6) is on screen
+press Down 24
+wait 40
+press Left 60
+wait 60
+peek8 FFE800
+peek8 FFE802
+snap slot1-west
+exit

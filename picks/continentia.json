@@ -1,0 +1,26 @@
+{
+ "continent": "continentia",
+ "selection": "checker and tour and completion, then a farthest-point pick on terrain features",
+ "maps": [
+  {"seed": 57, "attempt": 9, "sha1": "1b573c3d9766eda0a3b1c5aa51a30855721cb3d0"},
+  {"seed": 37, "attempt": 9, "sha1": "e4efa68681a4226b074428ec1a2af2efba285ef0"},
+  {"seed": 21, "attempt": 1, "sha1": "ac01c7ae30bd1b5e2ec697fdaf31af527b55c027"},
+  {"seed": 43, "attempt": 9, "sha1": "9db4f9525ad090e3cfc6d03db669d37ea5cf5131"},
+  {"seed": 52, "attempt": 0, "sha1": "1da081c9ac4d1d84078abc5652edb324fac41ce1"},
+  {"seed": 58, "attempt": 3, "sha1": "4be9194e03f854eed37a8446959d28751b58d2c5"},
+  {"seed": 26, "attempt": 0, "sha1": "c34ddbce803161da1df9b6110e82a06674405e38"},
+  {"seed": 33, "attempt": 21, "sha1": "d9b069e2093cf3ccae7060e77fb8d5f8ed14d729"},
+  {"seed": 53, "attempt": 5, "sha1": "280989f255569895cb26e44ef23d2da98dcd8d5d"},
+  {"seed": 60, "attempt": 2, "sha1": "b5c503b4fcd0abbace441bab7a37db22f636dbfc"},
+  {"seed": 5, "attempt": 8, "sha1": "79763dbd1b628858e1d8cd28d5f8ec21590e1876"},
+  {"seed": 22, "attempt": 0, "sha1": "5d1183823ca0c9c656db561fde44408f62092c09"},
+  {"seed": 9, "attempt": 3, "sha1": "d314f7c371b3b41e58c30c50e22846c91056b60b"},
+  {"seed": 25, "attempt": 1, "sha1": "933306a752cbbaa2481c3b3395d2d356ce0d6ef3"},
+  {"seed": 16, "attempt": 1, "sha1": "abfe240cc34780c863ddcdc9dccaae0d28ef712d"},
+  {"seed": 55, "attempt": 5, "sha1": "6a6d1693c1bb8a7c875b82f6123c5c288a947561"},
+  {"seed": 39, "attempt": 2, "sha1": "75f5f7e5c2582f9b12311e3d1c787052d8525d91"},
+  {"seed": 30, "attempt": 1, "sha1": "093a291d2cf78325fff8ea04974beef23ac0b69b"},
+  {"seed": 4, "attempt": 0, "sha1": "63d7c71e012bb617b572c5ef303a46d17438dd39"},
+  {"seed": 13, "attempt": 1, "sha1": "2b214dd9871622b2a8aced4e82e257d6235199b5"}
+ ]
+}

@@ -1,0 +1,5 @@
+# P0.6: like slot1.steps, but writes 1 to the map-slot byte $FF5624 at the title screen first (MAME only).
+wait 1200
+poke8 FF5624 01
+peek8 FF5624
+include slot1.steps

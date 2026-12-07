@@ -1,0 +1,39 @@
+# Golden equivalence: new game (Knight, Normal), then four RAM checkpoints. Waits on RAM, not only frames.
+wait 1200
+press Start        # skip intro to the class art
+wait 120
+press Start        # Knight is preselected
+wait 120
+press Start        # difficulty: Normal is preselected
+wait 120
+press Start
+wait 180
+press Start
+waitram8 FFE472 01 1500    # overworld flag
+wait 120
+dumpram golden/g0-newgame.bin
+# walk a few tiles from the start (11,5)
+walk Down 11 4 240
+walk Up 11 5
+walk Down 11 4
+walk Up 11 5
+wait 30
+dumpram golden/g1-walk.bin
+# open the army menu and close it again
+menu 0
+wait 60
+settle
+wait 30
+dumpram golden/g2-menu.bin
+# let days pass: "wait" menu item (5) a few times
+menu 5
+wait 60
+settle
+menu 5
+wait 60
+settle
+wait 30
+dumpram golden/g3-days.bin
+peek16 FFFF3C
+peek16 FFFF3E
+exit
