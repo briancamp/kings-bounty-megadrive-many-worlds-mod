@@ -1,8 +1,9 @@
 # King's Bounty: Many Worlds Mod
 
 An unofficial mod for the Sega Genesis / Mega Drive game *King's Bounty: The Conqueror's Quest* (USA, 1991).
-Every new game is played on a different world: each of the four continents is picked from a pool of
-generated maps, while the castles, towns and the story stay where you know them.
+
+After 35 years, the game's 4 static maps were getting a bit old, so here's a mod that adds 80 new maps, with
+4 randomly selected for each playthrough.
 
 <p align="center"><img src="docs/images/title.png" width="640" alt="Title screen with the Many Worlds Mod subtitle"></p>
 
